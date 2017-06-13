@@ -16,3 +16,4 @@
 * Unique drops from enemies with luck system
 * Blessing / curse system
 * Unlockable classes and class upgrades
+* Rebalance difficulty curve
